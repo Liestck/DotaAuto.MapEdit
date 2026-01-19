@@ -1,0 +1,233 @@
+{
+  "base": {
+    "point": {
+      "x": 1384,
+      "y": 864
+    },
+    "category": 2
+  },
+  "base_enemy": {
+    "point": {
+      "x": 1568,
+      "y": 692
+    },
+    "category": 2
+  },
+  "thron": {
+    "point": {
+      "x": 1399,
+      "y": 847
+    },
+    "category": 1
+  },
+  "thron_enemy": {
+    "point": {
+      "x": 1548,
+      "y": 711
+    },
+    "category": 1
+  },
+  "t1_middle": {
+    "point": {
+      "x": 1456,
+      "y": 793
+    },
+    "category": 3
+  },
+  "t1_middle_enemy": {
+    "point": {
+      "x": 1484,
+      "y": 768
+    },
+    "category": 3
+  },
+  "t2_middle_enemy": {
+    "point": {
+      "x": 1508,
+      "y": 746
+    },
+    "category": 3
+  },
+  "t2_middle": {
+    "point": {
+      "x": 1435,
+      "y": 815
+    },
+    "category": 3
+  },
+  "t1_bot": {
+    "point": {
+      "x": 1540,
+      "y": 857
+    },
+    "category": 3
+  },
+  "t1_bot_enemy": {
+    "point": {
+      "x": 1558,
+      "y": 805
+    },
+    "category": 3
+  },
+  "t1_top": {
+    "point": {
+      "x": 1393,
+      "y": 752
+    },
+    "category": 3
+  },
+  "t1_top_enemy": {
+    "point": {
+      "x": 1408,
+      "y": 700
+    },
+    "category": 3
+  },
+  "t2_bot": {
+    "point": {
+      "x": 1472,
+      "y": 856
+    },
+    "category": 3
+  },
+  "t2_bot_enemy": {
+    "point": {
+      "x": 1559,
+      "y": 770
+    },
+    "category": 3
+  },
+  "t2_top_enemy": {
+    "point": {
+      "x": 1476,
+      "y": 698
+    },
+    "category": 3
+  },
+  "t2_top": {
+    "point": {
+      "x": 1392,
+      "y": 787
+    },
+    "category": 3
+  },
+  "t3_top": {
+    "point": {
+      "x": 1390,
+      "y": 818
+    },
+    "category": 3
+  },
+  "t3_middle": {
+    "point": {
+      "x": 1417,
+      "y": 826
+    },
+    "category": 3
+  },
+  "t3_bot": {
+    "point": {
+      "x": 1426,
+      "y": 856
+    },
+    "category": 3
+  },
+  "t3_top_enemy": {
+    "point": {
+      "x": 1522,
+      "y": 700
+    },
+    "category": 3
+  },
+  "t3_middle_enemy": {
+    "point": {
+      "x": 1532,
+      "y": 727
+    },
+    "category": 3
+  },
+  "t3_bot_enemy": {
+    "point": {
+      "x": 1559,
+      "y": 737
+    },
+    "category": 3
+  },
+  "gate_bot": {
+    "point": {
+      "x": 1573,
+      "y": 863
+    },
+    "category": 12
+  },
+  "gate_top": {
+    "point": {
+      "x": 1378,
+      "y": 686
+    },
+    "category": 12
+  },
+  "wisdom": {
+    "point": {
+      "x": 1373,
+      "y": 766
+    },
+    "category": 6
+  },
+  "wisdom_enemy": {
+    "point": {
+      "x": 1582,
+      "y": 790
+    },
+    "category": 6
+  },
+  "bounty": {
+    "point": {
+      "x": 1485,
+      "y": 837
+    },
+    "category": 11
+  },
+  "bounty_enemy": {
+    "point": {
+      "x": 1463,
+      "y": 718
+    },
+    "category": 11
+  },
+  "ap": {
+    "point": {
+      "x": 1422,
+      "y": 782
+    },
+    "category": 13
+  },
+  "ap_enemy": {
+    "point": {
+      "x": 1520,
+      "y": 782
+    },
+    "category": 3
+  },
+  "lotus_top": {
+    "point": {
+      "x": 1376,
+      "y": 716
+    },
+    "category": 7
+  },
+  "lotus_bot": {
+    "point": {
+      "x": 1574,
+      "y": 842
+    },
+    "category": 7
+  },
+  "roshan_top": {
+    "point": {
+      "x": 1436,
+      "y": 745
+    },
+    "category": 8
+  }
+}
